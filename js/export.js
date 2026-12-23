@@ -13,7 +13,7 @@ const Exporter = (() => {
     return `${dd}/${mm}/${d.getFullYear()}`;
   }
 
-  const COMPANY_NAME = 'Gulf Fiberglass & Plastic Factory W.L.L.';
+  const COMPANY_NAME = 'Mohammed Sajjad';
   const DEVELOPER_CREDIT = 'Developed by Mohammed Sajjad with Claude AI';
 
   // Re-render the already-loaded header logo onto a canvas to get a data URL
