@@ -26,7 +26,7 @@ A professional, fully client-side **Bank Reconciliation Automation** web applica
 
 ## 🚀 Live Demo
 
-**[→ Open App on GitHub Pages](https://YOUR_USERNAME.github.io/bank-reconciliation/)**
+**[→ Open App on GitHub Pages](https://sajjadbdai.github.io/bank-reconciliation/)**
 
 ---
 
